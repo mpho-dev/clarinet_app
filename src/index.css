@@ -1,0 +1,444 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+  height: -webkit-fill-available;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif;
+  @apply bg-background-light dark:bg-background-dark text-primary-light dark:text-primary-dark;
+  touch-action: manipulation;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overscroll-behavior: none;
+  -webkit-overflow-scrolling: touch;
+  min-height: 100vh;
+  min-height: -webkit-fill-available;
+}
+
+/* Prevent iOS rubber-band scrolling / pull-to-refresh */
+body {
+  overscroll-behavior: none;
+}
+
+/* Desktop: constrain and center the app */
+@media (min-width: 1200px) {
+  .app-container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+}
+
+@layer utilities {
+  .safe-area-pb {
+    padding-bottom: env(safe-area-inset-bottom, 0);
+  }
+  
+  .safe-area-pt {
+    padding-top: env(safe-area-inset-top, 0);
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-surface-light/90 dark:bg-surface-dark/90 backdrop-blur-xl border;
+    border-color: #E8E6E3;
+  }
+  
+  .dark .glass {
+    border-color: #2A2A2A;
+  }
+  
+  .card {
+    @apply bg-surface-light dark:bg-surface-dark rounded-2xl;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    border: 1px solid #E8E6E3;
+  }
+  
+  .dark .card {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    border-color: #2A2A2A;
+  }
+  
+  .card-elevated {
+    @apply bg-surface-light dark:bg-surface-dark rounded-2xl;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    border: 1px solid #E8E6E3;
+  }
+  
+  .dark .card-elevated {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    border-color: #2A2A2A;
+  }
+  
+  .btn-primary {
+    @apply bg-accent-light dark:bg-accent-dark text-white font-medium rounded-xl px-6 py-3 
+           transition-all duration-200 ease-out
+           hover:opacity-90 active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface-light dark:bg-surface-dark text-primary-light dark:text-primary-dark font-medium rounded-xl px-6 py-3;
+    border: 1px solid #E8E6E3;
+    transition: all 0.2s ease-out;
+  }
+  
+  .dark .btn-secondary {
+    border-color: #2A2A2A;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 bg-surface-light dark:bg-surface-dark rounded-xl text-primary-light dark:text-primary-dark;
+    border: 1px solid #E8E6E3;
+    transition: all 0.2s;
+  }
+  
+  .dark .input-field {
+    border-color: #2A2A2A;
+  }
+  
+  .input-field::placeholder {
+    @apply text-secondary-light dark:text-secondary-dark;
+  }
+  
+  .input-field:focus {
+    @apply outline-none ring-2 ring-accent-light dark:ring-accent-dark;
+    border-color: transparent;
+  }
+  
+  .select-field {
+    @apply w-full px-4 py-3 bg-surface-light dark:bg-surface-dark rounded-xl text-primary-light dark:text-primary-dark;
+    border: 1px solid #E8E6E3;
+    transition: all 0.2s;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%236B6B6B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    background-size: 20px;
+    cursor: pointer;
+  }
+  
+  .dark .select-field {
+    border-color: #2A2A2A;
+  }
+  
+  .select-field:focus {
+    @apply outline-none ring-2 ring-accent-light dark:ring-accent-dark;
+    border-color: transparent;
+  }
+  
+  .slider-track {
+    @apply w-full h-2 bg-gray-200 dark:bg-gray-700 rounded-full appearance-none cursor-pointer;
+  }
+  
+  .slider-track::-webkit-slider-thumb {
+    @apply w-5 h-5 bg-accent-light dark:bg-accent-dark rounded-full appearance-none cursor-pointer
+           shadow-md hover:scale-110 transition-transform duration-150;
+  }
+  
+  .slider-track::-moz-range-thumb {
+    @apply w-5 h-5 bg-accent-light dark:bg-accent-dark rounded-full appearance-none cursor-pointer
+           border-0 shadow-md hover:scale-110 transition-transform duration-150;
+  }
+  
+  .chip {
+    @apply inline-flex items-center px-3 py-1.5 rounded-full text-sm font-medium
+           bg-gray-100 dark:bg-gray-800 text-secondary-light dark:text-secondary-dark
+           transition-all duration-150;
+  }
+  
+  .chip-active {
+    @apply bg-accent-light dark:bg-accent-dark text-white;
+  }
+  
+  .section-title {
+    @apply text-sm font-semibold uppercase tracking-wider text-secondary-light dark:text-secondary-dark mb-3;
+  }
+  
+  .divider {
+    @apply h-px bg-border-light dark:bg-border-dark;
+  }
+
+  /* Video Thumbnail Premium Styles */
+  .video-thumbnail {
+    @apply block w-full rounded-xl overflow-hidden bg-gray-900 relative cursor-pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-out;
+  }
+
+  .video-thumbnail:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+  }
+
+  .video-thumbnail .thumbnail-wrapper {
+    @apply relative aspect-video;
+  }
+
+  .video-thumbnail:hover .thumbnail-overlay {
+    background-color: rgba(0, 0, 0, 0.15);
+  }
+
+  .video-thumbnail .thumbnail-overlay {
+    @apply absolute inset-0 transition-colors duration-300;
+    background-color: rgba(0, 0, 0, 0.3);
+  }
+
+  .video-thumbnail:hover .play-button {
+    transform: scale(1.1);
+    background-color: white;
+  }
+
+  .video-thumbnail .play-button {
+    @apply w-14 h-14 rounded-full flex items-center justify-center transition-all duration-300;
+    background-color: rgba(255, 255, 255, 0.95);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+
+  .video-thumbnail .play-icon {
+    @apply w-7 h-7 text-gray-900 ml-1;
+  }
+
+  .video-thumbnail .duration-badge {
+    @apply absolute bottom-3 right-3 text-xs px-2.5 py-1 rounded-lg font-medium;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+  }
+
+  .video-thumbnail .thumbnail-title {
+    @apply p-3;
+    background-color: #FFFFFF;
+  }
+
+  .dark .video-thumbnail .thumbnail-title {
+    background-color: #1E1E1E;
+  }
+
+  .video-thumbnail .title-text {
+    @apply text-sm leading-relaxed line-clamp-2;
+    color: #1A1A1A;
+  }
+
+  .dark .video-thumbnail .title-text {
+    color: #F5F5F5;
+  }
+
+  /* Blur preview for tutorial sections */
+  .blur-preview {
+    @apply relative overflow-hidden;
+  }
+
+  .blur-preview::after {
+    content: '';
+    @apply absolute bottom-0 left-0 right-0 h-8;
+    background: linear-gradient(to top, #FFFFFF, transparent);
+  }
+
+  .dark .blur-preview::after {
+    background: linear-gradient(to top, #1E1E1E, transparent);
+  }
+}
+
+/* Gradient overlays */
+.gradient-surface {
+  background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
+}
+
+.gradient-subtle {
+  background: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.02) 100%);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 dark:bg-gray-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-400 dark:bg-gray-500;
+}
+
+/* Hover only on devices that support it (no sticky hover on mobile) */
+@media (hover: hover) {
+  .hover-lift {
+    transition: transform 0.15s ease-out, box-shadow 0.15s ease-out;
+  }
+  .hover-lift:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  .hover-bg:hover {
+    @apply bg-gray-50 dark:bg-gray-800/50;
+  }
+}
+
+/* Skeleton loading animation */
+@keyframes shimmer {
+  0% { background-position: -200px 0; }
+  100% { background-position: calc(200px + 100%) 0; }
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #e5e7eb 25%, #f3f4f6 50%, #e5e7eb 75%);
+  background-size: 200px 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: 8px;
+}
+
+.dark .skeleton {
+  background: linear-gradient(90deg, #2a2a2a 25%, #3a3a3a 50%, #2a2a2a 75%);
+  background-size: 200px 100%;
+}
+
+/* Focus states for accessibility */
+:focus-visible {
+  @apply outline-2 outline-offset-2 outline-accent-light dark:outline-accent-dark;
+}
+
+/* Selection colors */
+::selection {
+  @apply bg-accent-light/20 dark:bg-accent-dark/30;
+}
+
+/* Page transition animations */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+}
+
+@keyframes ripple {
+  0% {
+    transform: scale(0);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+.animate-slide-up {
+  animation: slideInUp 0.4s ease-out forwards;
+}
+
+.animate-slide-left {
+  animation: slideInLeft 0.4s ease-out forwards;
+}
+
+.animate-slide-right {
+  animation: slideInRight 0.4s ease-out forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.3s ease-out forwards;
+}
+
+.animate-pulse-once {
+  animation: pulse 0.3s ease-out;
+}
+
+/* Key pressed animation */
+.key-transition {
+  transition: all 0.15s ease-out;
+}
+
+/* Button micro-interactions */
+.btn-press {
+  transition: transform 0.1s ease-out;
+}
+
+.btn-press:active {
+  transform: scale(0.96);
+}
+
+.btn-press-sm:active {
+  transform: scale(0.98);
+}
+
+/* Ripple effect container */
+.ripple-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple-effect {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(128, 128, 128, 0.3);
+  animation: ripple 0.6s ease-out forwards;
+  pointer-events: none;
+}

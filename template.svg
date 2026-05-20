@@ -1,0 +1,346 @@
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#"
+            xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:svg="http://www.w3.org/2000/svg"
+            xmlns="http://www.w3.org/2000/svg" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+            xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="260" height="550" viewBox="0 0 260 550"
+            version="1.1" id="diagram" sodipodi:docname="clarinet.svg" inkscape:version="0.92.3 (2405546, 2018-03-11)">
+            <sodipodi:namedview pagecolor="#ffffff" bordercolor="#666666" borderopacity="1" objecttolerance="10"
+                gridtolerance="10" guidetolerance="10" inkscape:pageopacity="0" inkscape:pageshadow="2"
+                inkscape:window-width="1920" inkscape:window-height="1008" id="namedview2187" showgrid="false"
+                inkscape:zoom="4.837416" inkscape:cx="73.959925" inkscape:cy="220.8419" inkscape:window-x="0"
+                inkscape:window-y="0" inkscape:window-maximized="1" inkscape:current-layer="svg2"></sodipodi:namedview>
+            <g id="allkeys" transform="">
+                <rect id="background" x="51" y="-5.637800216674805" width="215.99766540527344"
+                    height="562.3148021697998" stroke="none" fill="transparent" class=""></rect>
+                <g id="aaflat" name="A, A-flat keys" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                    stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="needed"
+                    style="fill: none; stroke: rgb(0, 0, 0); stroke-opacity: 1;">
+                    <path id="akey"
+                        d="M138.58 71.55C141.8634 71.60563 145.5272 68.392 146.8325 64.5526C152.9966 46.4216 145.2289 28.6266 138.58 25.2816C131.931 28.9406 124.163 46.7356 130.3275 64.8666C131.6328 68.706 135.2966 71.6054 138.58 71.5497C138.58 71.5497 138.58 71.55 138.58 71.55"
+                        name="A key" fill="black" fill-opacity="0" stroke="black" stroke-width="3" stroke-opacity="1"
+                        stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                    <path id="aflat"
+                        d="M167.24 24.234C172.9393 29.4641 173.9518 37.938 172.6824 45.202C170.667 57.318 166.5491 68.855 168.186 81.873C169.3169 87.459 171.7801 94.303 177.1486 97.07C182.1816 98.5505 185.7645 94.7154 187.8616 88.6401C190.9225 79.6713 190.4945 70.0021 189.777 60.6951C188.1194 47.3941 182.3996 35.0301 175.805 23.5141C174.545 20.9589 172.1218 17.8525 168.8947 18.6969C166.6994 19.31111 165.465 22.5557 167.2407 24.2337C167.2407 24.2337 167.24 24.234 167.24 24.234"
+                        name="A-flat key" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="">
+                    </path>
+                </g>
+                <g id="thumb" name="Thumb keys" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                    stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="needed"
+                    style="fill: none; stroke: rgb(0, 0, 0); stroke-opacity: 1;">
+                    <path id="register"
+                        d="M84.0 6.3622C78.2778 37.7662 72.556 60.6062 75.4168 86.3002C76.07071 92.7971 80.1209 103.5292 84.0 103.4302C88.184 103.32316 91.8096 93.2482 92.5832 86.3002C95.4443 60.6062 89.7221 37.7662 84.0 6.3622C84.0 6.3622 84.0 6.3622 84.0 6.3622"
+                        name="Register key" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="">
+                    </path>
+                    <path id="lthumb"
+                        d="M84.0 154.92C95.581 154.92 105.0 145.5011 105.0 133.92C105.0 122.3389 95.5811 112.92 84.0 112.92C72.419 112.92 63.0 122.3389 63.0 133.92C63.0 145.5011 72.4189 154.92 84.0 154.92C84.0 154.92 84.0 154.92 84.0 154.92"
+                        name="Left thumb" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="">
+                    </path>
+                </g>
+                <path id="l1"
+                    d="M138.58 124.36C150.161 124.36 159.58 114.9411 159.58 103.36C159.58 91.779 150.1611 82.36 138.58 82.36C126.9989 82.36 117.58 91.7789 117.58 103.36C117.58 114.941 126.9989 124.36 138.58 124.36C138.58 124.36 138.58 124.36 138.58 124.36"
+                    name="Left first finger" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                    stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                <path id="l2"
+                    d="M138.58 185.47C150.161 185.47 159.58 176.0511 159.58 164.47C159.58 152.8889 150.1611 143.47 138.58 143.47C126.9989 143.47 117.58 152.8889 117.58 164.47C117.58 176.0511 126.9989 185.47 138.58 185.47C138.58 185.47 138.58 185.47 138.58 185.47"
+                    name="Left second finger" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                    stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                <path id="lsliver"
+                    d="M145.64 197.54C149.9316 203.2051 192.964 190.3018 190.825 185.701C183.7328 184.2327 142.14 191.7105 145.64 197.54C145.64 197.54 145.64 197.54 145.64 197.54"
+                    name="Left sliver key" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                    stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="needed">
+                </path>
+                <path id="l3"
+                    d="M138.58 245.47C150.161 245.47 159.58 236.0511 159.58 224.47C159.58 212.8889 150.1611 203.47 138.58 203.47C126.9989 203.47 117.58 212.8889 117.58 224.47C117.58 236.0511 126.9989 245.47 138.58 245.47C138.58 245.47 138.58 245.47 138.58 245.47"
+                    name="Left third finger" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                    stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                <g id="lpinky" name="Left little finger keys" fill="black" fill-opacity="0" stroke="black"
+                    stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true"
+                    class="needed" style="fill: none; stroke: rgb(0, 0, 0); stroke-opacity: 1;">
+                    <path id="lfsharpcsharp"
+                        d="M203.38 359.92C204.31958 357.745 204.04853 355.0396 205.1412 352.6717C206.05513 350.8728 209.58 348.7931 211.7446 345.1734C216.9104 336.5349 217.2077 327.2554 216.0927 318.6554C214.8418 309.0071 209.1106 298.7204 203.5297 298.7554C201.5087 298.7681 200.0581 299.42995 199.0309 301.7547C198.0037 304.0795 197.4443 307.3374 197.1128 311.0026C196.44988 318.3329 196.71174 327.3496 196.71174 333.6046C196.71174 333.6046 196.63004 359.9676 196.63004 359.9676C197.92654 359.9463 203.87104 360.19724 203.37964 359.9207C203.37964 359.9207 203.38 359.92 203.38 359.92"
+                        name="Left F-sharp/C-sharp" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="">
+                    </path>
+                    <path id="lfc"
+                        d="M194.82 290.53C203.955 298.1804 231.624 291.6526 229.446 281.8254C224.8434 269.6344 195.29 278.7444 194.82 290.53C194.82 290.53 194.82 290.53 194.82 290.53"
+                        name="Left F/C" fill="black" fill-opacity="0" stroke="black" stroke-width="3" stroke-opacity="1"
+                        stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                    <path id="leb"
+                        d="M185.0 360.0C184.71244 359.9445 184.49308 346.557 184.49433 345.965C184.49433 343.025 182.15273 341.6582 181.23883 339.8593C180.32493 338.0604 178.80003 335.9807 176.63543 332.361C171.46963 323.7225 171.17233 314.443 172.28733 305.843C173.53823 296.1947 179.26943 285.908 184.85033 285.943C186.87133 285.9557 188.32193 286.61755 189.34913 288.9423C190.37633 291.2671 190.93573 294.525 191.26723 298.1902C191.93015 305.5205 191.66829 314.5372 191.66829 320.7922C191.66829 320.7922 191.74999 360.0472 191.74999 360.0472C191.74999 360.0472 185.00039 360.0003 185.00039 360.0003C185.00039 360.0003 185.0 360.0 185.0 360.0"
+                        name="Left E/B" fill="black" fill-opacity="0" stroke="black" stroke-width="3" stroke-opacity="1"
+                        stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                    <path id="lgsharpdsharp"
+                        d="M198.5 360.0C198.5 360.0 191.5 360.0 191.5 360.0C191.5 360.0 191.5 356.2778 191.5 356.2778C191.5 355.0 191.4178 353.8402 189.9023 351.1456C186.2856 344.7148 185.6111 336.3276 186.3917 329.9256C187.26749 322.7431 189.4999 315.9996 193.3928 315.0366C193.49993 314.9996 196.4999 314.9996 196.8934 315.0366C200.5 315.99959 203.0187 322.7427 203.8945 329.9256C204.67516 336.3279 204.02063 344.7146 200.404 351.1456C198.8886 353.8402 198.5 354.9999 198.5 356.2778C198.5 356.2778 198.5 360.0 198.5 360.0"
+                        name="Left A-flat/E-flat" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="none" class="never">
+                    </path>
+                    <path id="llowd"
+                        d="M220.25 313.12C229.385 320.7704 257.054 314.2426 254.876 304.4154C250.2734 292.2244 220.72 301.3344 220.25 313.12C220.25 313.12 220.25 313.12 220.25 313.12"
+                        name="Left low D" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="none" class="never">
+                    </path>
+                    <path name="Left F-sharp/C-sharp (cutaway for left A-flat/E-flat)" id="lfsharpcsharpcutaway"
+                        d="M203.5293 298.75586C201.5083 298.76856 200.05845 299.42916 199.03125 301.75391C198.00405 304.07871 197.44478 307.33675 197.11328 311.00195C196.99599 312.29897 196.91362 313.65914 196.84766 315.03711C196.85366 315.03755 196.88786 315.03666 196.89256 315.03711C200.49916 316.0001 203.01871 322.74288 203.89451 329.92578C204.67517 336.32808 204.02091 344.71548 200.40428 351.14648C198.88888 353.84108 198.49998 354.99944 198.49998 356.27734C198.49998 356.27734 198.49998 360.0 198.49998 360.0C200.69351 360.0475 203.75675 360.13257 203.37889 359.9199C203.37889 359.9199 203.38089 359.9199 203.38089 359.9199C204.32047 357.7449 204.04798 355.03975 205.14065 352.67186C206.05458 350.87295 209.57957 348.79351 211.74417 345.17381C216.90997 336.53531 217.20683 327.25623 216.09183 318.65623C214.84093 309.00793 209.11023 298.72084 203.52933 298.75584C203.52933 298.75584 203.5293 298.75586 203.5293 298.75586"
+                        fill="black" fill-opacity="0" stroke="black" stroke-width="3" stroke-opacity="1"
+                        stroke-linejoin="round" stroke-linecap="round" display="none" class="never"></path>
+                    <path name="Left E/B (cutaway for left A-flat/E-flat)" id="lebcutaway"
+                        d="M184.84961 285.94336C179.26871 285.90836 173.53801 296.19545 172.28711 305.84375C171.17211 314.44375 171.46897 323.72283 176.63477 332.36133C178.79937 335.98103 180.32438 338.06047 181.23828 339.85938C182.15218 341.65828 184.49414 343.02484 184.49414 345.96484C184.49314 346.55684 184.71244 359.9445 185.0 360.0C185.0 360.0 191.75 360.0469 191.75 360.0469C191.75 360.0469 191.75 360.0 191.75 360.0C191.75 360.0 191.5 360.0 191.5 360.0C191.5 360.0 191.5 356.27734 191.5 356.27734C191.5 354.99954 191.4178 353.84108 189.90234 351.14648C186.28564 344.71568 185.61198 336.32778 186.39258 329.92578C187.13186 323.86282 188.84188 318.12683 191.69727 315.90234C191.74107 310.32558 191.77287 303.7763 191.26758 298.18945C190.93608 294.52425 190.37681 291.26621 189.34961 288.94141C188.32241 286.61666 186.87061 285.95606 184.84961 285.94336C184.84961 285.94336 184.84961 285.94336 184.84961 285.94336"
+                        fill="black" fill-opacity="0" stroke="black" stroke-width="3" stroke-opacity="1"
+                        stroke-linejoin="round" stroke-linecap="round" display="none" class="never"></path>
+                    <g name="C-sharp/G-sharp keys" id="csharpgsharpkeys" fill="black" fill-opacity="0" stroke="black"
+                        stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                        display="true" class="needed" style="fill: none; stroke: rgb(0, 0, 0); stroke-opacity: 1;">
+                        <path id="csharp"
+                            d="M147.73 254.78C162.881 258.854 173.899 262.9281 186.295 260.891C189.4294 260.42543 194.6068 257.5418 194.5589 254.78C194.5073 251.8011 189.6469 249.2198 186.295 248.669C173.899 246.632 162.881 250.706 147.73 254.78C147.73 254.78 147.73 254.78 147.73 254.78"
+                            name="Left C-sharp/G-sharp key" fill="black" fill-opacity="0" stroke="black"
+                            stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                            display="true" class=""></path>
+                        <path name="Right C-sharp/G-sharp key (a la Leblanc by Backun)"
+                            d="M147.73 254.78C166.169 265.327 158.664 267.573 157.1184 280.039C156.68007 283.1773 157.98457 288.9583 160.6476 289.6921C163.5198 290.48365 167.3685 286.5498 168.8432 283.4898C177.74309 262.59241 159.58575 258.28512 147.73 254.78C147.73 254.78 147.73 254.78 147.73 254.78"
+                            id="rcsharp" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                            stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="none"
+                            class="never"></path>
+                    </g>
+                </g>
+                <path id="separator" d="M157.23 268.22C157.23 268.22 119.916 268.22 119.916 268.22" name="Separator"
+                    fill="black" fill-opacity="0" stroke="black" stroke-width="3" stroke-opacity="1"
+                    stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                <g id="rside" name="Right side keys" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                    stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="needed"
+                    style="fill: none; stroke: rgb(0, 0, 0); stroke-opacity: 1;">
+                    <path id="trill1"
+                        d="M103.06 243.64C103.06 247.2522 97.8409 250.1603 91.358 250.1603C84.8751 250.1603 79.656 247.2523 79.656 243.64C79.656 240.0278 84.8751 237.1197 91.358 237.1197C97.8409 237.1197 103.06 240.0277 103.06 243.64C103.06 243.64 103.06 243.64 103.06 243.64"
+                        name="Trill key 1" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="">
+                    </path>
+                    <path id="trill2"
+                        d="M103.06 260.27C103.06 263.8822 97.8409 266.7903 91.358 266.7903C84.8751 266.7903 79.656 263.8822 79.656 260.27C79.656 256.6578 84.8751 253.7497 91.358 253.7497C97.8409 253.7497 103.06 256.6578 103.06 260.27C103.06 260.27 103.06 260.27 103.06 260.27"
+                        name="Trill key 2" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="">
+                    </path>
+                    <path id="sidefsharpcsharp"
+                        d="M104.69 276.89C104.69 280.5022 98.7432 283.4103 91.356 283.4103C83.9688 283.4103 78.022 280.5023 78.022 276.89C78.022 273.2778 83.9688 270.3697 91.356 270.3697C98.7432 270.3697 104.69 273.2777 104.69 276.89C104.69 276.89 104.69 276.89 104.69 276.89"
+                        name="Side F-sharp/C-sharp" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="">
+                    </path>
+                    <path id="sidedsharpasharp"
+                        d="M104.69 293.52C104.69 297.1322 98.7432 300.0403 91.356 300.0403C83.9688 300.0403 78.022 297.1323 78.022 293.52C78.022 289.9078 83.9688 286.9997 91.356 286.9997C98.7432 286.9997 104.69 289.9077 104.69 293.52C104.69 293.52 104.69 293.52 104.69 293.52"
+                        name="Side E-flat/B-flat" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="">
+                    </path>
+                </g>
+                <path id="r1"
+                    d="M138.58 332.96C150.161 332.96 159.58 323.5411 159.58 311.96C159.58 300.3789 150.1611 290.96 138.58 290.96C126.9989 290.96 117.58 300.3789 117.58 311.96C117.58 323.5411 126.9989 332.96 138.58 332.96C138.58 332.96 138.58 332.96 138.58 332.96"
+                    name="Right first finger" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                    stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                <path id="rsliver2"
+                    d="M137.03 344.25C132.7384 349.9151 89.706 337.0118 91.845 332.411C98.9372 330.9427 140.53 338.4205 137.03 344.25C137.03 344.25 137.03 344.25 137.03 344.25"
+                    name="Right second sliver key" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                    stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="none" class="never">
+                </path>
+                <path id="r2"
+                    d="M138.58 394.08C150.161 394.08 159.58 384.6611 159.58 373.08C159.58 361.4989 150.1611 352.08 138.58 352.08C126.9989 352.08 117.58 361.4989 117.58 373.08C117.58 384.6611 126.9989 394.08 138.58 394.08C138.58 394.08 138.58 394.08 138.58 394.08"
+                    name="Right second finger" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                    stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                <path id="rsliver"
+                    d="M137.03 405.36C132.7384 411.0251 89.706 398.1218 91.845 393.521C98.9372 392.0527 140.53 399.5305 137.03 405.36C137.03 405.36 137.03 405.36 137.03 405.36"
+                    name="Right sliver key" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                    stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="needed">
+                </path>
+                <path id="r3"
+                    d="M138.58 453.47C150.161 453.47 159.58 444.0511 159.58 432.47C159.58 420.8889 150.1611 411.47 138.58 411.47C126.9989 411.47 117.58 420.8889 117.58 432.47C117.58 444.0511 126.9989 453.47 138.58 453.47C138.58 453.47 138.58 453.47 138.58 453.47"
+                    name="Right third finger" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                    stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                <g name="Right little finger keys" id="rpinky" fill="black" fill-opacity="0" stroke="black"
+                    stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true"
+                    class="needed" style="fill: none; stroke: rgb(0, 0, 0); stroke-opacity: 1;">
+                    <path
+                        d="M91.070312 458.26953C83.462266 458.18563 77.777031 460.17375 77.429688 465.15625C74.353727 480.96609 115.06852 489.46362 128.64062 483.50195C115.48448 480.45545 103.68233 473.93656 105.39062 465.15625C105.51576 463.36128 106.33865 461.95745 107.68945 460.89648C101.96504 459.29594 96.099091 458.32498 91.070312 458.26953C91.070312 458.26953 91.070312 458.26953 91.070312 458.26953"
+                        id="rfsharpcsharp" name="Right F-sharp/C-sharp" fill="black" fill-opacity="0" stroke="black"
+                        stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                        display="true" class=""></path>
+                    <path
+                        d="M91.070312 487.89844C83.462266 487.81454 77.777031 489.80266 77.429688 494.78516C74.353727 510.59499 115.06852 519.09448 128.64062 513.13281C115.48448 510.08631 103.68233 503.56547 105.39062 494.78516C105.51576 492.99019 106.33865 491.58831 107.68945 490.52734C101.96504 488.9268 96.099091 487.95389 91.070312 487.89844C91.070312 487.89844 91.070312 487.89844 91.070312 487.89844"
+                        id="reb" name="Right E/B" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="">
+                    </path>
+                    <path id="rgsharpdsharp"
+                        d="M160.84 479.11C158.3383 492.176 101.785 483.685 105.39 465.156C106.5015 449.212 162.261 463.9237 160.84 479.11C160.84 479.11 160.84 479.11 160.84 479.11"
+                        name="Right A-flat/E-flat" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="">
+                    </path>
+                    <path id="rfc"
+                        d="M160.84 508.74C158.3383 521.806 101.785 513.315 105.39 494.786C106.5015 478.842 162.261 493.5537 160.84 508.74C160.84 508.74 160.84 508.74 160.84 508.74"
+                        name="Right F/C" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="">
+                    </path>
+                    <path
+                        d="M91.070312 517.5293C83.462266 517.4454 77.777031 519.43352 77.429688 524.41602C74.353904 540.22495 115.06423 548.72333 128.63867 542.76367C115.48325 539.71699 103.68241 533.19593 105.39062 524.41602C105.51576 522.62105 106.33865 521.21721 107.68945 520.15625C101.96504 518.5557 96.099091 517.58474 91.070312 517.5293C91.070312 517.5293 91.070312 517.5293 91.070312 517.5293"
+                        id="rloweflat" name="Right low E-flat (cutaway)" fill="black" fill-opacity="0" stroke="black"
+                        stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                        display="none" class="never"></path>
+                    <path id="rlowd"
+                        d="M160.84 538.37C158.3383 551.436 101.785 542.945 105.39 524.416C106.5015 508.472 162.261 523.1837 160.84 538.37C160.84 538.37 160.84 538.37 160.84 538.37"
+                        name="Right low D" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="none" class="never">
+                    </path>
+                    <path name="Low F correction (a la Buffet Tosca)"
+                        d="M156.62 535.22C154.4974 546.306 106.515 539.1017 109.573 523.381C110.51602 509.853 157.826 522.3355 156.62 535.22C156.62 535.22 156.62 535.22 156.62 535.22"
+                        id="rtoscaf" fill="black" fill-opacity="0" stroke="black" stroke-width="3" stroke-opacity="1"
+                        stroke-linejoin="round" stroke-linecap="round" display="none" class="never"></path>
+                    <path name="Right F-sharp/C-sharp (outline intact)"
+                        d="M132.88 479.11C130.3783 492.176 73.825 483.685 77.43 465.156C78.5415 449.212 134.301 463.9237 132.88 479.11C132.88 479.11 132.88 479.11 132.88 479.11"
+                        id="rfsharpcsharpintact" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="none" class="never">
+                    </path>
+                    <path name="Right E/B (outline intact)"
+                        d="M132.88 508.74C130.3783 521.806 73.825 513.315 77.43 494.786C78.5415 478.842 134.301 493.5537 132.88 508.74C132.88 508.74 132.88 508.74 132.88 508.74"
+                        id="rebintact" fill="black" fill-opacity="0" stroke="black" stroke-width="3" stroke-opacity="1"
+                        stroke-linejoin="round" stroke-linecap="round" display="none" class="never"></path>
+                    <path name="Right low E-flat"
+                        d="M132.88 538.37C130.3783 551.436 73.825 542.945 77.43 524.416C78.5415 508.472 134.301 523.1837 132.88 538.37C132.88 538.37 132.88 538.37 132.88 538.37"
+                        id="rloweflatintact" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="none" class="never">
+                    </path>
+                </g>
+                <g id="rthumb" name="Right thumb keys" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                    stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="none" class="never"
+                    style="fill: none; stroke: rgb(0, 0, 0); stroke-opacity: 1;">
+                    <path id="lowefcorrection"
+                        d="M58.919 420.37C58.919 420.37 58.919 436.413 58.919 436.413C58.919 436.413 71.227 416.035 71.227 416.035C78.5453 403.918 78.2622 382.999 63.8767 354.527C56.8009 341.856 43.8077 345.2045 49.8137 358.5359C58.4331 374.6889 64.7797 398.3779 65.9787 408.2909C66.51039 413.4464 64.1594 417.5233 58.9188 420.3699C58.9188 420.3699 58.919 420.37 58.919 420.37"
+                        name="Low E/F correction (a la Yamaha CSGII)" fill="black" fill-opacity="0" stroke="black"
+                        stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                        display="none" class="never"></path>
+                    <path id="thumblowd"
+                        d="M18.876 360.42C3.217 351.4757 3.183 344.11 18.75837 335.021C34.33337 325.932 40.72937 329.5854 40.81337 347.619C40.89737 365.6526 34.53507 369.365 18.87637 360.42C18.87637 360.42 18.876 360.42 18.876 360.42"
+                        name="Thumb low D" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="">
+                    </path>
+                    <path id="thumblowcsharp"
+                        d="M46.876 366.42C46.876 366.42 62.876 366.42 62.876 366.42C69.524 366.42 74.876 371.772 74.876 378.42C74.876 378.42 74.876 384.42 74.876 384.42C74.876 391.068 69.524 396.42 62.876 396.42C62.876 396.42 46.876 396.42 46.876 396.42C40.228 396.42 34.876 391.068 34.876 384.42C34.876 384.42 34.876 378.42 34.876 378.42C34.876 371.772 40.228 366.42 46.876 366.42C46.876 366.42 46.876 366.42 46.876 366.42"
+                        name="Thumb low D-flat" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="">
+                    </path>
+                    <path id="thumblowc"
+                        d="M46.876 400.42C46.876 400.42 62.876 400.42 62.876 400.42C69.524 400.42 74.876 405.772 74.876 412.42C74.876 412.42 74.876 418.42 74.876 418.42C74.876 425.068 69.524 430.42 62.876 430.42C62.876 430.42 46.876 430.42 46.876 430.42C40.228 430.42 34.876 425.068 34.876 418.42C34.876 418.42 34.876 412.42 34.876 412.42C34.876 405.772 40.228 400.42 46.876 400.42C46.876 400.42 46.876 400.42 46.876 400.42"
+                        name="Thumb low C" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                        stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true" class="">
+                    </path>
+                </g>
+                <g id="rings" name="Rings" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                    stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="none" class="never">
+                    <path name="Left thumb ring" id="lthumbring"
+                        d="M84.0 112.91992C72.419 112.91992 63.0 122.33882 63.0 133.91992C63.0 145.50102 72.4189 154.91992 84.0 154.91992C95.581 154.91992 105.0 145.50102 105.0 133.91992C105.0 122.33882 95.5811 112.91992 84.0 112.91992C84.0 112.91992 84.0 112.91992 84.0 112.91992M84.0 124.76758C89.0441 124.76758 93.146484 128.86996 93.146484 133.91406C93.146484 138.95816 89.044 143.06055 84.0 143.06055C78.9559 143.06055 74.853516 138.95816 74.853516 133.91406C74.853516 128.86996 78.956 124.76758 84.0 124.76758C84.0 124.76758 84.0 124.76758 84.0 124.76758"
+                        fill="black" fill-opacity="0" stroke="black" stroke-width="3" stroke-opacity="1"
+                        stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                    <path name="Left first finger ring" id="l1ring"
+                        d="M138.58008 82.359375C126.99898 82.359375 117.58008 91.778275 117.58008 103.35938C117.58008 114.94038 126.99898 124.35938 138.58008 124.35938C150.16108 124.35938 159.58008 114.94047 159.58008 103.35938C159.58008 91.778375 150.16118 82.359375 138.58008 82.359375C138.58008 82.359375 138.58008 82.359375 138.58008 82.359375M138.58008 94.216797C143.62418 94.216797 147.72656 98.319281 147.72656 103.36328C147.72656 108.40738 143.62408 112.50977 138.58008 112.50977C133.53598 112.50977 129.43359 108.40728 129.43359 103.36328C129.43359 98.319181 133.53598 94.216797 138.58008 94.216797C138.58008 94.216797 138.58008 94.216797 138.58008 94.216797"
+                        fill="black" fill-opacity="0" stroke="black" stroke-width="3" stroke-opacity="1"
+                        stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                    <path name="Left second finger ring" id="l2ring"
+                        d="M138.58008 143.4707C126.99898 143.4707 117.58008 152.8896 117.58008 164.4707C117.58008 176.0518 126.99898 185.4707 138.58008 185.4707C150.16108 185.4707 159.58008 176.0518 159.58008 164.4707C159.58008 152.8896 150.16118 143.4707 138.58008 143.4707C138.58008 143.4707 138.58008 143.4707 138.58008 143.4707M138.58008 155.32812C143.62418 155.32812 147.72656 159.42866 147.72656 164.47266C147.72656 169.51676 143.62408 173.61914 138.58008 173.61914C133.53598 173.61914 129.43359 169.51666 129.43359 164.47266C129.43359 159.42856 133.53598 155.32812 138.58008 155.32812C138.58008 155.32812 138.58008 155.32812 138.58008 155.32812"
+                        fill="black" fill-opacity="0" stroke="black" stroke-width="3" stroke-opacity="1"
+                        stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                    <path name="Left third finger ring" id="l3ring"
+                        d="M138.58008 203.4707C126.99898 203.4707 117.58008 212.8896 117.58008 224.4707C117.58008 236.0518 126.99898 245.4707 138.58008 245.4707C150.16108 245.4707 159.58008 236.0518 159.58008 224.4707C159.58008 212.8896 150.16118 203.4707 138.58008 203.4707C138.58008 203.4707 138.58008 203.4707 138.58008 203.4707M138.58008 215.32812C143.62418 215.32812 147.72656 219.42866 147.72656 224.47266C147.72656 229.51676 143.62408 233.61914 138.58008 233.61914C133.53598 233.61914 129.43359 229.51666 129.43359 224.47266C129.43359 219.42856 133.53598 215.32812 138.58008 215.32812C138.58008 215.32812 138.58008 215.32812 138.58008 215.32812"
+                        fill="black" fill-opacity="0" stroke="black" stroke-width="3" stroke-opacity="1"
+                        stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                    <path name="Right first finger ring" id="r1ring"
+                        d="M138.58008 290.96094C126.99898 290.96094 117.58008 300.37984 117.58008 311.96094C117.58008 323.54204 126.99898 332.96094 138.58008 332.96094C150.16108 332.96094 159.58008 323.54204 159.58008 311.96094C159.58008 300.37984 150.16118 290.96094 138.58008 290.96094C138.58008 290.96094 138.58008 290.96094 138.58008 290.96094M138.58008 302.81641C143.62418 302.81641 147.72656 306.91879 147.72656 311.96289C147.72656 317.00699 143.62408 321.10938 138.58008 321.10938C133.53598 321.10938 129.43359 317.00699 129.43359 311.96289C129.43359 306.91879 133.53598 302.81641 138.58008 302.81641C138.58008 302.81641 138.58008 302.81641 138.58008 302.81641"
+                        fill="black" fill-opacity="0" stroke="black" stroke-width="3" stroke-opacity="1"
+                        stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                    <path name="Right second finger ring" id="r2ring"
+                        d="M138.58008 352.08008C126.99898 352.08008 117.58008 361.49898 117.58008 373.08008C117.58008 384.66118 126.99898 394.08008 138.58008 394.08008C150.16108 394.08008 159.58008 384.66118 159.58008 373.08008C159.58008 361.49898 150.16118 352.08008 138.58008 352.08008C138.58008 352.08008 138.58008 352.08008 138.58008 352.08008M138.58008 363.92773C143.62418 363.92773 147.72656 368.03012 147.72656 373.07422C147.72656 378.11832 143.62408 382.2207 138.58008 382.2207C133.53598 382.2207 129.43359 378.11832 129.43359 373.07422C129.43359 368.03012 133.53598 363.92773 138.58008 363.92773C138.58008 363.92773 138.58008 363.92773 138.58008 363.92773"
+                        fill="black" fill-opacity="0" stroke="black" stroke-width="3" stroke-opacity="1"
+                        stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                    <path name="Right third finger ring" id="r3ring"
+                        d="M138.58008 411.4707C126.99898 411.4707 117.58008 420.8896 117.58008 432.4707C117.58008 444.0518 126.99898 453.4707 138.58008 453.4707C150.16108 453.4707 159.58008 444.0518 159.58008 432.4707C159.58008 420.8896 150.16118 411.4707 138.58008 411.4707C138.58008 411.4707 138.58008 411.4707 138.58008 411.4707M138.58008 423.32812C143.62418 423.32813 147.72656 427.42856 147.72656 432.47266C147.72656 437.51676 143.62408 441.61914 138.58008 441.61914C133.53598 441.61914 129.43359 437.51676 129.43359 432.47266C129.43359 427.42856 133.53598 423.32812 138.58008 423.32812C138.58008 423.32812 138.58008 423.32812 138.58008 423.32812"
+                        fill="black" fill-opacity="0" stroke="black" stroke-width="3" stroke-opacity="1"
+                        stroke-linejoin="round" stroke-linecap="round" display="true" class=""></path>
+                </g>
+                <g id="halfholes" name="Half-holes" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                    stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="none" class="never"
+                    style="fill: none; stroke: rgb(0, 0, 0); stroke-opacity: 1;">
+                    <g id="lowerhalfholes" name="Lower half holes" fill="black" fill-opacity="0" stroke="black"
+                        stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                        display="none" class="never" style="fill: none; stroke: rgb(0, 0, 0); stroke-opacity: 1;">
+                        <path id="tlhh"
+                            d="M104.98 133.92C104.98 133.92 63.051 133.92 63.051 133.92C63.051 133.92 63.0272 133.92 63.0272 133.92C63.0034 145.501 72.4223 154.92 84.0032 154.92C95.5841 154.92 104.9792 145.5011 104.9792 133.92C104.9792 133.92 104.98 133.92 104.98 133.92"
+                            name="Thumb lower half-hole" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                            stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true"
+                            class="needed asneeded"></path>
+                        <path id="l1lhh"
+                            d="M159.55 103.36C159.55 103.36 117.621 103.36 117.621 103.36C117.621 103.36 117.5972 103.36 117.5972 103.36C117.5734 114.941 126.9923 124.36 138.5732 124.36C150.1541 124.36 159.5492 114.9411 159.5492 103.36C159.5492 103.36 159.55 103.36 159.55 103.36"
+                            name="Left first finger lower half-hole" fill="black" fill-opacity="0" stroke="black"
+                            stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                            display="true" class="needed asneeded"></path>
+                        <path id="l2lhh"
+                            d="M159.55 164.47C159.55 164.47 117.621 164.47 117.621 164.47C117.621 164.47 117.5972 164.47 117.5972 164.47C117.5734 176.051 126.9923 185.47 138.5732 185.47C150.1541 185.47 159.5492 176.0511 159.5492 164.47C159.5492 164.47 159.55 164.47 159.55 164.47"
+                            name="Left second finger lower half-hole" fill="black" fill-opacity="0" stroke="black"
+                            stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                            display="true" class="needed asneeded"></path>
+                        <path id="l3lhh"
+                            d="M159.55 224.47C159.55 224.47 117.621 224.47 117.621 224.47C117.621 224.47 117.5972 224.47 117.5972 224.47C117.5734 236.051 126.9923 245.47 138.5732 245.47C150.1541 245.47 159.5492 236.0511 159.5492 224.47C159.5492 224.47 159.55 224.47 159.55 224.47"
+                            name="Left third finger lower half-hole" fill="black" fill-opacity="0" stroke="black"
+                            stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                            display="true" class="needed asneeded"></path>
+                        <path id="r1lhh"
+                            d="M159.55 311.96C159.55 311.96 117.621 311.96 117.621 311.96C117.621 311.96 117.5972 311.96 117.5972 311.96C117.5734 323.541 126.9923 332.96 138.5732 332.96C150.1541 332.96 159.5492 323.5411 159.5492 311.96C159.5492 311.96 159.55 311.96 159.55 311.96"
+                            name="Right first finger lower half-hole" fill="black" fill-opacity="0" stroke="black"
+                            stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                            display="true" class="needed asneeded"></path>
+                        <path id="r2lhh"
+                            d="M159.55 373.08C159.55 373.08 117.621 373.08 117.621 373.08C117.621 373.08 117.5972 373.08 117.5972 373.08C117.5734 384.661 126.9923 394.08 138.5732 394.08C150.1541 394.08 159.5492 384.6611 159.5492 373.08C159.5492 373.08 159.55 373.08 159.55 373.08"
+                            name="Right second finger lower half-hole" fill="black" fill-opacity="0" stroke="black"
+                            stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                            display="true" class="needed asneeded"></path>
+                        <path id="r3lhh"
+                            d="M159.55 432.47C159.55 432.47 117.621 432.47 117.621 432.47C117.621 432.47 117.5972 432.47 117.5972 432.47C117.5734 444.051 126.9923 453.47 138.5732 453.47C150.1541 453.47 159.5492 444.0511 159.5492 432.47C159.5492 432.47 159.55 432.47 159.55 432.47"
+                            name="Right third finger lower half-hole" fill="black" fill-opacity="0" stroke="black"
+                            stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                            display="true" class="needed asneeded"></path>
+                    </g>
+                    <g id="upperhalfholes" name="Upper half holes" fill="black" fill-opacity="0" stroke="black"
+                        stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                        display="none" class="never" style="fill: none; stroke: rgb(0, 0, 0); stroke-opacity: 1;">
+                        <path id="tuhh"
+                            d="M104.98 133.92C104.98 133.92 63.051 133.92 63.051 133.92C63.051 133.92 63.0272 133.92 63.0272 133.92C63.0034 122.339 72.4223 112.92 84.0032 112.92C95.5841 112.92 104.9792 122.3389 104.9792 133.92C104.9792 133.92 104.98 133.92 104.98 133.92"
+                            name="Thumb upper half-hole" fill="black" fill-opacity="0" stroke="black" stroke-width="3"
+                            stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round" display="true"
+                            class="needed asneeded"></path>
+                        <path id="l1uhh"
+                            d="M159.55 103.36C159.55 103.36 117.621 103.36 117.621 103.36C117.621 103.36 117.5972 103.36 117.5972 103.36C117.5734 91.779 126.9923 82.36 138.5732 82.36C150.1541 82.36 159.5492 91.7789 159.5492 103.36C159.5492 103.36 159.55 103.36 159.55 103.36"
+                            name="Left first finger upper half-hole" fill="black" fill-opacity="0" stroke="black"
+                            stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                            display="true" class="needed asneeded"></path>
+                        <path id="l2uhh"
+                            d="M159.55 164.47C159.55 164.47 117.621 164.47 117.621 164.47C117.621 164.47 117.5972 164.47 117.5972 164.47C117.5734 152.889 126.9923 143.47 138.5732 143.47C150.1541 143.47 159.5492 152.8889 159.5492 164.47C159.5492 164.47 159.55 164.47 159.55 164.47"
+                            name="Left second finger upper half-hole" fill="black" fill-opacity="0" stroke="black"
+                            stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                            display="true" class="needed asneeded"></path>
+                        <path id="l3uhh"
+                            d="M159.55 224.47C159.55 224.47 117.621 224.47 117.621 224.47C117.621 224.47 117.5972 224.47 117.5972 224.47C117.5734 212.889 126.9923 203.47 138.5732 203.47C150.1541 203.47 159.5492 212.8889 159.5492 224.47C159.5492 224.47 159.55 224.47 159.55 224.47"
+                            name="Left third finger upper half-hole" fill="black" fill-opacity="0" stroke="black"
+                            stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                            display="true" class="needed asneeded"></path>
+                        <path id="r1uhh"
+                            d="M159.55 311.96C159.55 311.96 117.621 311.96 117.621 311.96C117.621 311.96 117.5972 311.96 117.5972 311.96C117.5734 300.379 126.9923 290.96 138.5732 290.96C150.1541 290.96 159.5492 300.3789 159.5492 311.96C159.5492 311.96 159.55 311.96 159.55 311.96"
+                            name="Left first finger upper half-hole" fill="black" fill-opacity="0" stroke="black"
+                            stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                            display="true" class="needed asneeded"></path>
+                        <path id="r2uhh"
+                            d="M159.55 373.08C159.55 373.08 117.621 373.08 117.621 373.08C117.621 373.08 117.5972 373.08 117.5972 373.08C117.5734 361.499 126.9923 352.08 138.5732 352.08C150.1541 352.08 159.5492 361.4989 159.5492 373.08C159.5492 373.08 159.55 373.08 159.55 373.08"
+                            name="Left second finger upper half-hole" fill="black" fill-opacity="0" stroke="black"
+                            stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                            display="true" class="needed asneeded"></path>
+                        <path id="r3uhh"
+                            d="M159.55 432.47C159.55 432.47 117.621 432.47 117.621 432.47C117.621 432.47 117.5972 432.47 117.5972 432.47C117.5734 420.889 126.9923 411.47 138.5732 411.47C150.1541 411.47 159.5492 420.8889 159.5492 432.47C159.5492 432.47 159.55 432.47 159.55 432.47"
+                            name="Right third finger upper half-hole" fill="black" fill-opacity="0" stroke="black"
+                            stroke-width="3" stroke-opacity="1" stroke-linejoin="round" stroke-linecap="round"
+                            display="true" class="needed asneeded"></path>
+                    </g>
+                </g>
+            </g>
+        </svg>

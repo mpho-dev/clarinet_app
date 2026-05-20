@@ -1,0 +1,225 @@
+{
+  "beginner": {
+    "title": "Beginner",
+    "sections": [
+      {
+        "id": "getting-started",
+        "title": "Getting Started",
+        "content": "Welcome to the clarinet! This section will guide you through setting up your instrument and making your first sounds.\n\n**Parts of Your Clarinet:**\nYour Bb clarinet consists of five main parts:\n1. **Mouthpiece** - Where you create the sound\n2. **Barrel** - Connects mouthpiece to upper joint\n3. **Upper Joint** - Has most of the finger keys\n4. **Lower Joint** - Continues the finger keys\n5. **Bell** - Projects the sound outward\n\n**Assembly Tips:**\n- Always assemble on a clean surface\n- Use cork grease if joints are tight\n- Align the bridge key (the curved metal key) when connecting parts\n- Be gentle - the clarinet is delicate!\n\n**Care Note:** Always remove the reed after playing and store it in a reed guard to prevent cracking.",
+        "videos": [
+          { "title": "Clarinet 101: Setting Up & First Notes", "youtubeId": "ApUqq2bp87o", "duration": "9:30" }
+        ]
+      },
+      {
+        "id": "putting-on-reed",
+        "title": "Putting on the Reed",
+        "content": "Proper reed placement is crucial for a good sound.\n\n**Steps:**\n1. Moisten the reed in your mouth for 30-60 seconds\n2. Place the reed flat against the mouthpiece facing, with the flat side facing you\n3. The reed should extend about 1-2mm past the tip of the mouthpiece\n4. Position the ligature over the reed, centered on the mouthpiece\n5. Tighten the screws evenly - not too tight!\n\n**Tips:**\n- Never soak the reed in water - it will swell and become unusable\n- A damp reed is more responsive than a dry one\n- Check the reed for cracks before placing it",
+        "videos": [
+          { "title": "How to Put on a Clarinet Reed", "youtubeId": "h5v1WFkStZs", "duration": "3:25" }
+        ]
+      },
+      {
+        "id": "embouchure",
+        "title": "Forming the Embouchure",
+        "content": "The embouchure is the shape of your mouth when playing. A good embouchure is essential for a clear, steady sound.\n\n**How to Form Your Embouchure:**\n1. Roll your bottom lip over your bottom teeth to protect them\n2. Place the mouthpiece about 1/3 to 1/2 way into your mouth\n3. Set your top teeth on top of the mouthpiece (not on the reed)\n4. Create a seal by pulling the corners of your mouth inward\n5. Your chin should be flat and firm\n\n**Common Mistakes to Avoid:**\n- Biting too hard on the mouthpiece\n- Rolling the top lip under (bubo effect)\n- Placing too much mouthpiece in your mouth\n- Squinting or tensing the face\n\nRemember: The clarinet should rest on your bottom lip, not your teeth!",
+        "videos": [
+          { "title": "3 Things I Wish I Knew As a Beginner", "youtubeId": "zsdOlJAEI8I", "duration": "5:33" }
+        ]
+      },
+      {
+        "id": "first-sounds",
+        "title": "Producing First Sounds",
+        "content": "Making your first sound on clarinet takes practice. Don't get discouraged!\n\n**Steps to Your First Sound:**\n1. Assemble just the mouthpiece and barrel\n2. Form your embouchure\n3. Take a deep breath from your diaphragm (belly breathing)\n4. Exhale steadily and let your tongue touch the reed lightly (like saying 'too')\n5. Let the air flow continuously - don't stop!\n\n**The Clarinet Triangle:**\nProfessionals use this concept: Air + Tongue + Voicing = Sound. All three must work together.\n\n**Common Problems:**\n- No sound: Check that the reed is properly aligned\n- Squeaking: Usually caused by incorrect embouchure or too fast air\n- Weak sound: Make sure you're using enough air support from your belly",
+        "videos": [
+          { "title": "How to Play Clarinet (Basics)", "youtubeId": "B-4hxxZI5xI", "duration": "28:32" }
+        ]
+      },
+      {
+        "id": "basic-fingerings",
+        "title": "Basic Fingerings",
+        "content": "Now let's learn your first notes! Start with these fundamentals.\n\n**First Five Notes (Chalumeau Register):**\n\n**G (Middle Line on Staff):**\n- No fingers down!\n- This is your open note\n\n**F (Fourth Space):**\n- Add left-hand first finger (left index finger)\n\n**E (Fourth Line):**\n- Add left-hand second finger\n\n**D (Third Space):**\n- Add left-hand third finger (left ring finger)\n\n**C (Third Line):**\n- Add both ring fingers (left and right)\n\n**Finger Position Tips:**\n- Keep fingers curved over the keys\n- Cover holes completely with the fleshy part of your fingers\n- Keep fingers close to the keys for quick movement\n- Don't lift fingers too high - keep them near the keys",
+        "videos": [
+          { "title": "Learn First 5 Notes (C-D-E-F-G)", "youtubeId": "h5v1WFkStZs", "duration": "3:25" }
+        ]
+      },
+      {
+        "id": "care-maintenance",
+        "title": "Care & Maintenance",
+        "content": "Proper care will keep your clarinet playing well for years.\n\n**Daily Care:**\n- Swab the clarinet after every playing session\n- Wipe keys with a soft cloth\n- Remove the reed and store in a reed guard\n- Keep the case closed when not in use\n\n**Weekly Care:**\n- Clean the mouthpiece with a swab\n- Check for any stuck notes or sticky keys\n- Inspect the reed for cracks or splits\n\n**Monthly Care:**\n- Apply small amount of cork grease if needed\n- Check screws for tightness\n- Clean the case\n\n**Important Notes:**\n- Never leave a reed on the mouthpiece overnight\n- Don't use harsh chemicals or solvents\n- Store in a room-temperature environment\n- Let the clarinet warm up before playing if cold\n- Avoid eating or drinking (except water) before playing",
+        "videos": []
+      },
+      {
+        "id": "breath-support",
+        "title": "Breath Support & Air Control",
+        "content": "Air is the foundation of all clarinet playing. Think of the clarinet as an air-powered instrument.\n\n**How to Breathe Properly:**\n1. Breathe from your diaphragm (your stomach expands, not your shoulders)\n2. Keep your chest relaxed and open\n3. Inhale silently through the mouth\n4. Exhale with steady, controlled air\n\n**Air Speed vs Air Amount:**\n- Faster air = higher notes and clearer tone\n- Slower air = softer, lower playing\n- Think 'warm air' for low notes and 'fast air' for higher notes\n\n**Exercise:**\n- Blow air onto your hand\n- Change speed without changing pressure\n- Try long tones focusing only on steady airflow\n\n**Key Idea:** The clarinet doesn't need force — it needs **consistent, supported air**."
+      },
+      {
+        "id": "how-clarinet-works",
+        "title": "How the Clarinet Works",
+        "content": "Understanding how the clarinet produces sound will make learning much easier.\n\n**Basic Principle:**\n- The reed vibrates when air passes through it\n- This creates sound waves inside the clarinet\n- The length of the air column determines the pitch\n\n**Fingerings Change Pitch By:**\n- Opening holes = shorter air column = higher pitch\n- Closing holes = longer air column = lower pitch\n\n**The Register Key:**\n- The clarinet does NOT jump an octave like most instruments\n- It jumps a **twelfth** (12 notes higher)\n- This is why fingerings repeat in higher registers\n\n**Why This Matters:**\n- Helps you understand why notes crack\n- Explains why fingerings repeat\n- Makes learning altissimo much easier later"
+      },
+      {
+        "id": "intro-register-key",
+        "title": "Introduction to the Register Key",
+        "content": "The register key (thumb key on the back) is what allows you to play higher notes.\n\n**What It Does:**\n- Raises the pitch by a twelfth\n- Transforms low notes into higher register notes\n\n**Example:**\n- Low G becomes high D\n- Same fingers, plus register key\n\n**Tips for Beginners:**\n- Don't press too hard\n- Keep your thumb relaxed\n- Use faster air when adding the register key\n\n**Common Mistakes:**\n- Forgetting to adjust air speed\n- Squeaking due to weak air support\n\nYou'll explore this more in the intermediate section when crossing the break."
+      } 
+    ],
+    "recommendedBooks": [
+      { "title": "Essential Elements for Clarinet in Bb", "author": "Hal Leonard" },
+      { "title": "Rubank Elementary Method Clarinet", "author": "N.W. Hovey" },
+      { "title": "Accent on Achievement, Bb Clarinet Book 1", "author": "John O'Reilly & Mark Williams" },
+      { "title": "Clarinet For Dummies", "author": "David Etheridge" },
+      { "title": "The Ultimate Clarinet Book For Beginners", "author": "Maggie Gray" }
+    ]
+  },
+  "intermediate": {
+    "title": "Intermediate",
+    "sections": [
+      {
+        "id": "voicing",
+        "title": "Voicing (The Hidden Skill)",
+        "content": "Voicing refers to the position of your tongue and throat inside your mouth. It is one of the most important — and most overlooked — aspects of clarinet playing.\n\n**Think of Saying Vowels:**\n- 'AH' → lower tongue → darker tone\n- 'EE' → higher tongue → brighter tone\n\n**Why Voicing Matters:**\n- Controls pitch stability\n- Prevents squeaks\n- Essential for high notes and altissimo\n\n**Basic Exercise:**\n- Play a G\n- Slowly move your tongue from 'AH' to 'EE'\n- Notice pitch and tone changes\n\n**Key Insight:**\nYour fingers choose the note — your voicing helps it **speak correctly**."
+      },
+      {
+        "id": "intonation",
+        "title": "Intonation (Playing in Tune)",
+        "content": "Intonation is your ability to play in tune with yourself and others.\n\n**What Affects Intonation:**\n- Air speed\n- Embouchure pressure\n- Voicing (tongue position)\n- Fingerings (including alternates)\n\n**Common Tendencies:**\n- Throat tones are often flat\n- Clarion B and C can be sharp\n\n**How to Fix Pitch:**\n- Faster air = raises pitch\n- Relax embouchure = lowers pitch\n- Adjust voicing ('EE' raises, 'AH' lowers)\n\n**Practice Tips:**\n- Use a tuner daily\n- Play long tones with drones\n- Listen more than you look\n\n**Important:** Good intonation is about **listening and adjusting**, not just fingerings."
+      },
+      {
+        "id": "pinky-technique",
+        "title": "Pinky Technique & Key Choices",
+        "content": "Your pinky fingers control multiple keys, and choosing the correct one is essential for smooth playing.\n\n**Key Concept:**\nMany notes have TWO pinky options (left and right).\n\n**Why This Exists:**\n- To avoid awkward finger jumps\n- To allow smoother transitions\n\n**Rule of Thumb:**\n- Alternate pinkies when moving between notes\n- Avoid using the same pinky twice in a row when possible\n\n**Example:**\n- E → F: switch pinkies\n- C# → D: choose closest option\n\n**Practice Tip:**\nSlowly practice passages and experiment with different pinky combinations.\n\nThis concept is essential for fluid, advanced playing."
+      },
+      {
+        "id": "crossing-break",
+        "title": "Crossing the Break",
+        "content": "The 'break' is where you move from the lower register (chalumeau) to the clarion register (using the register key). This is one of the most challenging techniques for intermediate players.\n\n**Understanding the Break:**\nThe break occurs between written B4 and C5. When you cross the break, you'll need to:\n1. Use the register key (thumb key)\n2. Adjust your air speed and support\n3. Slightly change your embouchure\n\n**Common Problems:**\n- Cracking or squeaking when crossing\n- The note 'stuck' in the lower register\n- Unclear tone at the break\n\n**Practice Tips:**\n- Go slowly - don't rush\n- Use long, slow scales that cross the break\n- Focus on smooth transitions between B4 and C5\n- Practice the 'seven basic fingerings' that work in all registers\n\nThe key is maintaining steady air support while adding the register key. Think of it as lifting - not forcing - into the upper register.",
+        "videos": [
+          { "title": "Clarinet High Notes Unlocked: Mastering the Upper Register", "youtubeId": "3OxfS8fHKiU", "duration": "8:54" }
+        ]
+      },
+      {
+        "id": "finger-position",
+        "title": "Finger Position & Technique",
+        "content": "Proper finger position affects your tone, intonation, and speed.\n\n**Left Hand Position:**\n- Thumb controls the register key (back of the instrument)\n- First finger covers the first tone hole (and side keys)\n- Second finger covers the second tone hole\n- Third finger covers the third tone hole\n- Pinky finger can reach the lower keys (E, Eb, C#, fork F)\n\n**Right Hand Position:**\n- Thumb supports the instrument from below\n- First, second, and third fingers cover the right-hand tone holes\n- Pinky finger reaches the right-side keys\n\n**Key Principles:**\n- Cover tone holes completely with the fleshy pads\n- Keep fingers curved (arched) \n- Move fingers straight up and down, not sideways\n- Keep fingers close to the keys - don't lift high\n- Practice with a mirror to check hand position\n\n**Common Issues:**\n- Squeaks often come from improper finger placement\n- Uncovered holes cause notes to crack or speak poorly",
+        "videos": [
+          { "title": "Perfect Right Hand Position for Clarinet", "youtubeId": "D3e5pr05EUU", "duration": "9:19" },
+          { "title": "Best Finger Placement: Avoid Squeaks & Play Clean Notes", "youtubeId": "xQvYMDBQxQ0", "duration": "20:10" }
+        ]
+      },
+      {
+        "id": "articulation",
+        "title": "Articulation & Tonguing",
+        "content": "Articulation is how you start and separate notes. Good articulation creates clear, musical playing.\n\n**Single Tonguing:**\nThe basic articulation technique using 'ta' or 'da' to start notes:\n- Place tongue tip on the reed (behind the tip)\n- Release quickly to start the sound\n- Keep the tongue light - don't push hard\n\n**Tonguing Patterns to Practice:**\n- Legato (no tongue) - connected notes\n- Staccato - short, separated notes\n- Tenuto - held for full value\n\n**Common Articulation Issues:**\n- Double tonguing (ta-ka) for fast passages\n- Avoid 'duck' sounding articulation\n- Don't tongue too hard - it chokes the sound\n\n**Practice Approach:**\n- Start slow with single notes\n- Focus on clean, even attacks\n- Use a metronome for consistency",
+        "videos": []
+      },
+      {
+        "id": "long-tones",
+        "title": "Long Tones",
+        "content": "Long tones are the foundation of a beautiful clarinet sound. They build tone quality, breath control, and intonation.\n\n**How to Practice Long Tones:**\n1. Choose a comfortable note (middle G or A works well)\n2. Start at a comfortable dynamic (mezzo-forte)\n3. Hold the note for as long as possible (4-8 seconds)\n4. Focus on:\n   - Steady pitch (no wobbling)\n   - Even tone throughout\n   - Smooth dynamics (crescendo and decrescendo)\n   - Relaxed embouchure\n\n**Why Long Tones Matter:**\n- Develops consistent air support\n- Improves intonation awareness\n- Builds embouchure strength\n- Creates muscle memory for good tone\n\n**Practice Routine:**\n- Start each practice session with 2-3 minutes of long tones\n- Play through the full range of the clarinet\n- Use a tuner to check pitch stability\n- Record yourself to monitor progress",
+        "videos": []
+      },
+      {
+        "id": "scales-arpeggios",
+        "title": "Scales & Arpeggios",
+        "content": "Scales and arpeggios are essential for developing finger technique, musicality, and understanding of keys.\n\n**Scale Practice Guidelines:**\n- Start at a slow tempo (60-80 BPM)\n- Play each scale 2-4 octaves\n- Use a metronome and increase gradually\n- Practice all 12 major and minor keys\n\n**Arpeggio Patterns:**\n- Major arpeggios: Root, 3rd, 5th, 8ve\n- Minor arpeggios: Root, b3rd, 5th, 8ve\n- Dominant 7th arpeggios: Root, 3rd, 5th, b7th\n- Diminished arpeggios: Root, b3rd, b5th, 6th\n\n**Practice Approach:**\n- Focus on even, smooth playing\n- Watch for notes that crack or stick\n- Use alternate fingerings where helpful\n- Practice with different articulation patterns\n\n**Recommended Scales Books:**\n- Rubank Scale and Arpeggios\n- Klose Scales\n- H. Voxman Scales and Arpeggios",
+        "videos": []
+      },
+      {
+        "id": "alternate-fingerings",
+        "title": "Alternate Fingerings",
+        "content": "Alternate fingerings are alternative key combinations that produce the same pitch but can improve smoothness, intonation, or tone color.\n\n**Why Use Alternate Fingerings:**\n- Smoother transitions between notes\n- Better intonation in certain registers\n- Easier finger patterns for fast passages\n- Help with specific notes that stick or crack\n\n**Common Alternate Fingerings:**\n\n**For Trills:**\n- C to D: Use side keys instead of lifting all fingers\n- F to G: Use thumb or side key for smoother trill\n\n**For Transitions:**\n- Low C to G: Use side F/C key\n- E to F: Can use different finger combinations\n\n**For Intonation:**\n- Some notes tend sharp or flat and can be adjusted with alternate fingerings\n\n**Tips for Learning:**\n- Don't overdo it - standard fingerings work fine for most playing\n- Focus on fingerings that solve specific problems\n- Practice slowly until alternates become automatic",
+        "videos": [
+          { "title": "Trill and Tremolo Tips for Clarinetists", "youtubeId": "KZMNHgrQyz0", "duration": "" }
+        ]
+      },
+      {
+        "id": "practice-strategies",
+        "title": "Practice Strategies",
+        "content": "Effective practice is about quality, not just quantity.\n\n**Negative Space Practice:**\nThis technique involves:\n1. Identify a challenging passage\n2. Play only certain notes, audiate (mentally hear) the others\n3. Gradually fill in the missing notes\n4. Works particularly well for difficult transitions\n\n**Chunking Method:**\n- Break difficult passages into small chunks (2-4 notes)\n- Master each chunk before combining\n- Practice in reverse: end to beginning\n\n**Slow Practice:**\n- Play at half speed with full concentration\n- Increase tempo only when playing perfectly\n- Use metronome for objective feedback\n\n**Warm-Up Routine:**\n1. Long tones (2-3 minutes)\n2. Scales and arpeggios (5-10 minutes)\n3. Technical exercises (5 minutes)\n4. Repertoire work (remainder of session)\n\n**Practice Journal:**\nTrack what you practice, for how long, and any breakthroughs or challenges.",
+        "videos": [
+          { "title": "Master Clarinet Faster with Negative Space Practice", "youtubeId": "0jYwGA_4RKA", "duration": "10:46" }
+        ]
+      }
+    ],
+    "recommendedBooks": [
+      { "title": "Rubank Intermediate Method Clarinet", "author": "N.W. Hovey" },
+      { "title": "Klose - Daily Exercises and Technical Studies", "author": "Hyacinthe Klosé" },
+      { "title": "Baermann - Complete Method for Clarinet, Op. 63", "author": "Carl Baermann" },
+      { "title": "Rose - 32 Etudes for Clarinet", "author": "Cyrille Rose" },
+      { "title": "Accent on Achievement, Book 2", "author": "John O'Reilly & Mark Williams" }
+    ]
+  },
+  "advanced": {
+    "title": "Advanced",
+    "sections": [
+      {
+        "id": "extended-techniques-overview",
+        "title": "Extended Techniques Overview",
+        "content": "Extended techniques expand the clarinet's sonic possibilities beyond traditional playing.\n\n**Categories of Extended Techniques:**\n\n1. **Multiphonics** - Producing two or more pitches simultaneously\n2. **Circular Breathing** - Maintaining continuous sound while inhaling through nose\n3. **Flutter Tonguing** - Rapid tongue or throat trill for tremolo effects\n4. **Slap Tonguing** - Sharp percussive attack\n5. **Altissimo** - Playing above high C (C6)\n6. **Microtones** - Notes between standard semitones\n7. **Key Clicks** - Sound produced by tapping keys\n8. **Growling** - Combining voice with clarinet playing\n\n**Getting Started:**\n- Extended techniques require solid fundamentals\n- Work on one technique at a time\n- Use a mirror and record yourself\n- Be patient - these take time to develop\n\n**Musical Context:**\nThese techniques appear in contemporary classical music, jazz, and experimental genres. They're not just showpieces - they serve musical expression.",
+        "videos": []
+      },
+      {
+        "id": "harmonics",
+        "title": "Harmonics & Overtone Series",
+        "content": "The clarinet naturally produces higher notes based on the harmonic series.\n\n**Key Concept:**\n- The register key activates higher harmonics\n- The clarinet overblows at a **twelfth**, not an octave\n\n**Example:**\n- Low C → G (with register key)\n- Low G → D\n\n**Why This Matters:**\n- Explains altissimo fingerings\n- Helps with tone consistency across registers\n- Improves control and accuracy\n\n**Exercise:**\n- Play low notes and add the register key\n- Focus on clean transitions\n\nUnderstanding harmonics unlocks the entire instrument."
+      },
+      {
+        "id": "equipment-setup",
+        "title": "Reeds, Mouthpieces & Setup",
+        "content": "Your equipment has a major impact on your sound and playability.\n\n**Reeds:**\n- Softer reeds: easier response, less control\n- Harder reeds: more control, harder to play\n\n**Mouthpieces:**\n- Open tip: louder, more flexible\n- Closed tip: more control and focus\n\n**Ligatures:**\n- Affect response and tone subtly\n\n**Finding Your Setup:**\n- Experiment gradually\n- Don't change everything at once\n- Choose what feels comfortable and consistent\n\n**Pro Tip:**\nA good setup makes playing easier — not harder."
+      },
+      {
+        "id": "circular-breathing",
+        "title": "Circular Breathing",
+        "content": "Circular breathing allows you to play continuously without pausing for breath by using air stored in your cheeks while inhaling through your nose.\n\n**Step-by-Step Process:**\n\n**Step 1: Cheek Control (Off Instrument)**\n- Fill your cheeks with air\n- Puff cheeks slightly, then squeeze air out through pursed lips\n- Practice controlling the airflow for 2-3 seconds\n\n**Step 2: Add Nasal Inhalation**\n- While squeezing air from cheeks, quickly inhale through nose\n- Practice this coordination until it feels natural\n\n**Step 3: The Switch**\n- Transition from cheek air back to lung air smoothly\n- The goal is no audible 'bump' in the sound\n\n**Step 4: Add the Clarinet**\n- Start with mouthpiece and barrel only\n- Move to full clarinet when comfortable\n- Begin with mid-register notes (G or A)\n\n**Practice Tips:**\n- Use the straw-in-water drill (blow bubbles while inhaling through nose)\n- Start with short cycles (2-3 seconds)\n- Practice daily for 10-15 minutes\n- Most players develop basic control in 2-4 weeks\n\n**Use in Music:**\nCircular breathing lets you play long, uninterrupted phrases. Use it to serve musical phrasing, not as a constant technique.",
+        "videos": []
+      },
+      {
+        "id": "flutter-tonguing",
+        "title": "Flutter Tonguing",
+        "content": "Flutter tonguing creates a rapid, rolling sound effect on the clarinet using either a tongue roll or throat gargle.\n\n**Two Methods:**\n\n**Tongue Flutter:**\n- Place tongue tip near ridge behind upper teeth\n- Blow air while trying to make a rolled 'r' sound\n- Similar to saying 'drdrdr' rapidly\n\n**Throat Flutter (More Common):\n- Create a gargling sound in the throat\n- Keep a steady stream of air\n- More relaxing for most players\n\n**Practice Steps:**\n1. Practice off-instrument first (tongue roll or throat gargle)\n2. Add clarinet and play long tones\n3. Introduce flutter while maintaining steady air\n4. Start slow, then increase speed\n\n**Common Uses:**\n- Tremolo effects in classical music\n- Jazz 'growl' style playing\n- Contemporary and avant-garde pieces\n- Fun effect for certain repertoire\n\n**Tip:** About 30-40% of players use mainly throat flutter because they find it easier than tongue rolling.",
+        "videos": []
+      },
+      {
+        "id": "multiphonics",
+        "title": "Multiphonics",
+        "content": "Multiphonics produce two or more pitches simultaneously on the clarinet.\n\n**How They Work:**\nThe clarinet's cylindrical bore normally favors a single pitch. Multiphonics work by using special fingerings that create competing resonances, allowing multiple pitches to sound at once.\n\n**Getting Started:**\n\n**Easy Multiphonics to Try:**\n\n1. **Throat A:**\n   - Finger A\n   - Add side keys 1 and 2\n   - Half-hole left index finger\n   - Think warm, covered tone\n\n2. **Low G:**\n   - Finger low G\n   - Add side F# key\n   - Slightly vent register key\n   - Play at soft dynamic\n\n**Technique Tips:**\n- Start with steady long tones first\n- Use slightly softer reed\n- Keep embouchure slightly relaxed\n- Use steady, not forced, air\n- Adjust tongue position for different effects\n\n**Practice Approach:**\n- Choose 3-5 beginner-friendly multiphonics\n- Practice one at a time until stable\n- Focus on consistency, not variety\n- 5 minutes daily for 4-6 weeks typically yields results\n\n**Singing-While-Playing:**\nHum or sing while playing to create multiphonic-like effects. Start with a comfortable mid-register note.",
+        "videos": []
+      },
+      {
+        "id": "altissimo",
+        "title": "Altissimo Register",
+        "content": "The altissimo register extends above high C (C6) and is used extensively in contemporary and jazz clarinet playing.\n\n**Understanding the Registers:**\n1. **Chalumeau** - Low E to Bb4 (no register key)\n2. **Clarion** - B4 to G5 (uses register key)\n3. **Altissimo** - G#5 and above (forked fingerings)\n\n**The Seven Basic Fingerings:**\nThese fingerings exist in all three registers and are essential for connecting registers smoothly:\n- Practice chromatic scale using these fingerings\n- Works 'as below, so above' - same fingers = related pitch in upper register\n\n**Altissimo Tips:**\n1. Remove mental barriers - it's just the next step\n2. Use lighter finger pressure\n3. Adjust voicing (tongue position) higher\n4. Slightly faster air speed may help\n\n**Key Fingerings:**\n- C6: Use regular C with side keys\n- D6: Fork fingering or overblow G\n- E6: Use A with side keys\n- F6: Use F with adjustments\n\n**Practice:**\n- Start with the seven basic fingerings\n- Work gradually into altissimo range\n- Use long, slow approach rather than forcing",
+        "videos": [
+          { "title": "Clarinet High Notes Unlocked: Mastering the Upper Register", "youtubeId": "3OxfS8fHKiU", "duration": "8:54" }
+        ]
+      },
+      {
+        "id": "double-trills",
+        "title": "Double Trills",
+        "content": "Double trills involve rapidly alternating between two different pitch pairs simultaneously, creating complex ornamental effects.\n\n**Two Types:**\n\n**Single-Key Double Trills:**\n- Fundamental fingering + rapid alternation of one key\n- Produces two different pitches\n- Easier to execute\n\n**Multi-Key Double Trills:**\n- Fundamental fingering + rapid alternation of two different keys\n- Can produce three or four pitches\n- More complex but very expressive\n\n**How to Practice:**\n1. Master basic trills first\n2. Start with simple combinations\n3. Use slow practice - speed comes later\n4. Focus on evenness between both note pairs\n\n**Fingering Charts:**\nConsult specialized trill charts for fingerings. Edward Palanker's trill chart is a standard reference.\n\n**Notation:**\nStandard trill notation applies - add 'double trill' or 'dbl tr' above the passage if clarity is needed.",
+        "videos": []
+      },
+      {
+        "id": "slap-tonguing",
+        "title": "Slap Tonguing",
+        "content": "Slap tonguing creates a sharp, percussive attack by using the tongue to stop the reed suddenly.\n\n**How It Works:**\n1. Position tongue on reed as for normal articulation\n2. Instead of gently releasing, pull tongue away rapidly\n3. The sudden pressure change creates a 'pop' sound\n\n**Types:**\n- **Basic Slap:** Single percussive attack\n- **Double Slap:** Two rapid slaps (ta-ka motion)\n- **Triple Slap:** Three rapid slaps\n\n**Practice Tips:**\n- Start with normal articulation first\n- Add slap gradually to single notes\n- Work up to patterns and faster tempos\n- Not all notes respond equally - experiment\n\n**Musical Uses:**\n- Jazz and klezmer music\n- Contemporary classical\n- Adding rhythmic accent\n- Expressive effects\n\n**Note:** Slap tonguing requires a responsive mouthpiece and reed setup. Harder reeds may be more difficult.",
+        "videos": []
+      },
+      {
+        "id": "recommended-advanced-books",
+        "title": "Recommended Advanced Studies",
+        "content": "Continue your development with these essential method books and studies.\n\n**Technique Development:**\n- Rose - 40 Studies for Clarinet (Cyrille Rose)\n- Jeanjean - Vade-Mecum du Clarinettiste\n- Cavallini - 30 Caprices\n- Klose - Daily Exercises and Technical Studies\n\n**Tone Development:**\n- Baermann - Complete Method for Clarinet, Op. 63 (3rd Division)\n- Dancla - Characteristic Studies\n\n**Articulation:**\n- Reginald Kell - 17 Staccato Studies\n- Voxman - Selected Studies\n\n**Altissimo:**\n- Thomas Filas - Altissimo Studies for Clarinet\n- Avrahm Galper - Tone, Technique, and Staccato\n\n**Extended Techniques:**\n- Robert Dick - The Other Side of the Clarinet\n- David Shifrin - Extended Techniques for Clarinet\n\n**Repertoire:**\n- Rose - 32 Etudes for Clarinet\n- Templeton - Characteristic Etudes\n- Gallois - 12 Characteristic Pieces\n\nThese books represent decades of clarinet pedagogy and are used by professionals worldwide.",
+        "videos": []
+      }
+    ],
+    "recommendedBooks": [
+      { "title": "Rose - 40 Studies for Clarinet", "author": "Cyrille Rose" },
+      { "title": "Jeanjean - Vade-Mecum du Clarinettiste", "author": "Paul Jeanjean" },
+      { "title": "Cavallini - 30 Caprices", "author": "Ernesto Cavallini" },
+      { "title": "Filas - Altissimo Studies for Clarinet", "author": "Thomas Filas" },
+      { "title": "Robert Dick - The Other Side of the Clarinet", "author": "Robert Dick" }
+    ]
+  }
+}
